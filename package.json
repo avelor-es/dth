@@ -1,0 +1,40 @@
+{
+  "name": "@avelor/dth",
+  "version": "1.0.0",
+  "description": "RFC 9401 compliant process termination with ceremonial dignity",
+  "type": "module",
+  "bin": {
+    "dth": "./bin/dth.js"
+  },
+  "scripts": {
+    "test": "node --test 'test/**/*.test.js'"
+  },
+  "files": [
+    "bin",
+    "src",
+    "locales"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "os": [
+    "darwin",
+    "linux"
+  ],
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/avelor-es/dth.git"
+  },
+  "keywords": [
+    "rfc9401",
+    "dth",
+    "death-flag",
+    "process",
+    "kill",
+    "tcp"
+  ]
+}
